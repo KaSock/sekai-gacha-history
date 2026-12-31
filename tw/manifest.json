@@ -2,16 +2,16 @@
   "schema_version": 1,
   "region": "tw",
   "upstream_repository": "https://github.com/kotori8823/sekai-tc-master-db",
-  "upstream_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-  "upstream_gacha_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-  "upstream_commit_time": "2026-12-29T20:10:22+08:00",
-  "upstream_data_version": "6.4.0.16",
-  "history_commits": 72,
+  "upstream_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
+  "upstream_gacha_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
+  "upstream_commit_time": "2026-12-31T11:27:35+08:00",
+  "upstream_data_version": "6.4.0.17",
+  "history_commits": 73,
   "covered_compact_commits": [],
-  "current_count": 60,
-  "archived_count": 940,
-  "sha256": "a1916164a9118b8ff738966bd786d6c578f8f2c961ad4868c5eee4e0feee0089",
-  "bytes": 23264734,
+  "current_count": 57,
+  "archived_count": 941,
+  "sha256": "b3fc11549147d7fef2488b08264d4246d7b2be62f12bc3a4248baf1ee767726d",
+  "bytes": 23327241,
   "gachas": {
     "1": {
       "last_seen_commit": "15a5df3dc837725598e1a28bedd249028ffe9acf",
@@ -494,7 +494,7 @@
       "present_in_latest": false
     },
     "145": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "146": {
@@ -918,7 +918,7 @@
       "present_in_latest": false
     },
     "252": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "253": {
@@ -1478,11 +1478,11 @@
       "present_in_latest": false
     },
     "392": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "393": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "394": {
@@ -2106,7 +2106,7 @@
       "present_in_latest": false
     },
     "579": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "657": {
@@ -2142,7 +2142,7 @@
       "present_in_latest": false
     },
     "1101": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "1102": {
@@ -2178,7 +2178,7 @@
       "present_in_latest": false
     },
     "3000": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "550": {
@@ -2358,7 +2358,7 @@
       "present_in_latest": false
     },
     "593": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "594": {
@@ -2390,7 +2390,7 @@
       "present_in_latest": false
     },
     "602": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "603": {
@@ -2890,7 +2890,7 @@
       "present_in_latest": false
     },
     "842": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10010": {
@@ -3018,19 +3018,19 @@
       "present_in_latest": false
     },
     "10000": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10001": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10002": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10003": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10014": {
@@ -3526,19 +3526,19 @@
       "present_in_latest": false
     },
     "10004": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10005": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10006": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10007": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "862": {
@@ -3554,7 +3554,7 @@
       "present_in_latest": false
     },
     "865": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "866": {
@@ -3582,87 +3582,87 @@
       "present_in_latest": false
     },
     "872": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "873": {
       "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-      "present_in_latest": true
+      "present_in_latest": false
     },
     "874": {
       "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-      "present_in_latest": true
+      "present_in_latest": false
     },
     "875": {
       "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-      "present_in_latest": true
+      "present_in_latest": false
     },
     "876": {
       "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
-      "present_in_latest": true
+      "present_in_latest": false
     },
     "877": {
       "last_seen_commit": "73d1363041e74a87d4c24b4df844dd215a8f6c3f",
       "present_in_latest": false
     },
     "878": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "879": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "880": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "882": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "883": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "888": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "889": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "890": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "884": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "885": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "886": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "887": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "891": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "892": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "893": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "10028": {
@@ -3686,35 +3686,35 @@
       "present_in_latest": false
     },
     "894": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "895": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "896": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "897": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "898": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "899": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "900": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "901": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "3011": {
@@ -3722,55 +3722,59 @@
       "present_in_latest": false
     },
     "3012": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "902": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "904": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "905": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "906": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "907": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "908": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "909": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "910": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "911": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "912": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "913": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     },
     "914": {
-      "last_seen_commit": "9c47c4c9c9bbe292b5ed124078b5aebc672ed697",
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
+      "present_in_latest": true
+    },
+    "915": {
+      "last_seen_commit": "d5533464623ea90d78b6ee659c30747f2b3b7776",
       "present_in_latest": true
     }
   }
